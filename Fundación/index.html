@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+<!--1. los meta tags -->
+  <meta charset="UTF-8">
+  <meta name="description" content="Fundación para llevar libros a lugares remotos o de escasos recursos">
+  <meta name="keywords" content="Fundación, libros, educación">
+  <meta name="author" content="Sofia Resendiz">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!--2.título de la página que aparece en el buscador-->
+<title>Palabras que viajan</title>
+<!--3.enlace al archivo CSS-->
+<link rel="stylesheet" href="CSS/style.css">
+</head>
+<!--Hasta acá va el head-->
+<body>
+    <header class="header">
+        <div class="container header-inner">
+<!--aquí colocamos el logo y ajustamos su tamaño-->
+        <a class="logo" href="#">
+<img src="IMG/LOGOpalabras.jpeg" alt="LOGOpalabras" height="100" />
+        </a>
+<!--aquí estan los botones que aparecen a la derecha en el header--> 
+    <nav class="inicio">
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+            <li><a class="btn-dona" href="#donar">Donar</a></li>
+        </ul>
+    </nav>
+       </div>
+    </header>
+
+    <main>
+<!-- HERO con video para que sea más atractiva la página-->
+     <section class="hero video-hero">
+      <video class="hero-video" id="heroVideo" autoplay muted loop playsinline>
+<!--aquí colocamos el video que llamamos desde la carpeta de IMG-->  
+        <source src="IMG/Palabras que viajan.mp4" type="video/mp4" />
+      </video>
+
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content container">
+        <div class="hero-text">
+<!--Frase que se relaciona con la fundación que ya no aparece en nuestro sitio-->
+          <h1>Porque la imaginación también necesita caminos.</h1>
+          <p>Nuestra misión es simple: acercar el poder de la lectura a cada rincón.</p>
+          <div class="hero-actions">
+          </section>  
+<!--Botones de donar y formar parte de la fundación-->
+            <a class="btn primary" href="#donar">Donar un libro</a>
+            <a class="btn outline" href="#voluntariado">Sé parte de nosotros</a>
+          </div>
+        </div>
+<!--Sección para que se suscriban en una nueva sección que llamamos newsletter-->
+        <section id="contacto" class="newsletter">
+      <div class="container newsletter-inner">
+        <div>
+          <h2>¡No te pierdas las novedades!</h2>
+          <p>Suscríbete para ver nuestros nuevos proyectos.</p>
+        </div>
+        <form id="subscribeForm" class="subscribe-form" novalidate>
+          <input id="email" type="email" placeholder="Tu correo electrónico" required />
+          <button class="btn primary" type="submit">Suscribirme</button>
+        </form>
+        <div id="formMessage" class="form-message"></div>
+      </div>
+    </section>
+<!--Empieza el footer-->
+</main>
+<footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+<!--Información acerca de la fundación-->
+        <h4>Nosotros</h4>
+        <p>Acercamos la lectura, la imaginación y el aprendizaje a comunidades rurales a través de bibliotecas móviles y talleres creativos.</p>
+      </div>
+      <div class="footer-col">
+<!--Enlaces que llevan a otras pestañas-->        
+        <h4>Enlaces</h4>
+        <ul>
+          <li><a href="#quienes">Conócenos</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#impacto">Impacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+<!--Información del contacto-->
+        <h4>Contacto</h4>
+        <address>
+          Avenida Insurgentes #49 <br/>Ciudad de México, México<br/>
+          <a href="mailto:palabrasqueviajan@outlook.com">palabrasqueviajan@outlook.com</a>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">© <span id="anio"></span> Palabras que viajan </div>
+    </div>
+  </footer>
+<!--Conexión a JS-->
+  <script src="JS/script.js"></script>
+</body>
+</html>
+<!--Conclusión: En cuanto al index como tal creo que llevando un orden se puede entender porque la manera en que trabajamos fue confusa y el orden del trabajo lo pude entender hasta las últimas sesiones-->
